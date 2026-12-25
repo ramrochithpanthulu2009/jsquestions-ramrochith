@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        <!-- 1 -->
+        var a=10;
+        var b="10";
+        console.log(a==b);
+        console.log(a===b);
+        <!-- 2 -->
+        var a=5;
+        var b=2;
+        console.log(a+b);
+        console.log(a-b);
+        console.log(a*b);
+         <!-- 3 -->
+         var a=10;
+         console.log(typeof a);
+         console.log(typeof "Hello");
+         console.log(typeof true);
+         <!-- 4 -->
+         var a=10;
+         var b="10";
+         console.log(a+b);
+         console.log(a-b);
+         <!-- 5 -->
+         var a=10;
+         a++;
+         console.log(a);
+         console.log(++a);
+          <!-- 6 -->
+          var a=10;
+          var b=5;
+          console.log(a>b);
+          console.log(a<b);
+          console.log(a!=b);
+           <!-- 7 -->
+          var x=true;
+          var y=false;
+          console.log(x+y);
+          console.log(x==1);
+          console.log(y==0);
+           <!-- 8 -->
+           var a=0;
+           var b="";
+           console.log(a==b);
+           console.log(a===b);
+           <!-- 9 -->
+           var a=10;
+           var b="hello";
+           console.log(a+b);
+           <!-- 10 -->
+            var a = 10;
+            var b = 3;
+            console.log(a % b);
+            console.log(a / b); 
+            <!-- 11 -->
+            console.log("5" + 2);
+            console.log("5" - 2);
+            console.log("5" * 2);
+            <!-- 12 -->
+            console.log(true + true);
+            console.log(false + 10);
+            <!-- 13 -->
+            var a = null;
+            var b;
+            console.log(typeof a);
+            console.log(typeof b);
+            <!-- 14 -->
+            console.log(10 == "10");
+            console.log(10 === "10");
+            console.log(10 !== "10");
+            <!-- 15 -->
+            console.log(Boolean(0));
+            console.log(Boolean(1));
+            console.log(Boolean(""));
+            console.log(Boolean("Hello"));
+            <!-- 16 -->
+            var x = 5;
+            
+            console.log(x++);
+            console.log(x);
+            console.log(++x);
+            <!-- 17 -->
+            console.log(2 + "2" + 2);
+            console.log(2 + 2 + "2");
+            <!-- 18 -->
+            console.log(typeof NaN);
+            console.log(NaN == NaN);
+            console.log(NaN === NaN);
+            <!-- 19 -->
+            var x = 10;
+            var y = 20;
+            var z = 30;
+            console.log(x < y && y < z);
+            console.log(x > y || y < z);
+            <!-- 20 -->
+            console.log(!true);
+            console.log(!false);
+            console.log(!!"Hello");
+            console.log(!!0);
+             <!-- 21 -->
+            var arr = [10, 20, 30];
+            console.log(arr.length);
+            console.log(arr[0]);
+            console.log(arr[2]);
+            <!-- 22 -->
+            var arr = [1, 2, 3];
+            arr.push(4);
+            console.log(arr);
+            <!-- 23 -->
+           var arr = [10, 20, 30];
+           arr.pop();
+           console.log(arr);
+           <!-- 24 -->
+           var str = "JavaScript";
+           console.log(str.length);
+           console.log(str[0]);
+           console.log(str[str.length - 1]);
+           <!-- 25 -->
+           var a = [1, 2, 3];
+           var b = a;
+           b.push(4);
+           console.log(a);
+           console.log(b);
+           <!-- 26 -->
+           var obj = {
+            name: "Ram",
+            age: 18
+           };
+           console.log(obj.name);
+           console.log(obj.age);
+           <!-- 27 -->
+            console.log("Hello" == new String("Hello"));
+            console.log("Hello" === new String("Hello"));
+            <!-- 28 -->
+            var x = 10;
+            if (x > 5) {
+                console.log("A");
+            } else {
+                console.log("B");
+            }
+            <!-- 29 -->
+            for (var i = 1; i <= 5; i++) {
+                console.log(i);
+            }
+            var x = 10;
+            function test() {
+                var x = 20;
+                console.log(x);
+            }
+            test();
+         console.log(x);
+        </script>
+    </body>
+</html>
